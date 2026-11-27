@@ -7,7 +7,7 @@ Your YouTube Music, in a classic skin.
 
 Avni is a macOS companion for YouTube Music with a classic skinnable player, original skins and local `.wsz` import. YouTube Music handles sign-in and audio playback.
 
-**Avni 0.1.0 public beta** is available for Apple Silicon Macs running macOS 14 (Sonoma) or later. The DMG is Developer ID signed and Apple notarized. This repository contains release information and branding; the application source and Homebrew cask are not published yet.
+**Avni 0.1.2 public beta** is available for Apple Silicon Macs running macOS 14 (Sonoma) or later. The DMG is Developer ID signed and Apple notarized. This repository contains release information and branding; the application source and Homebrew cask are not published yet.
 
 [Visit the Avni website](https://ramazanayyildiz.github.io/avni-site/)
 
@@ -21,7 +21,7 @@ Three original built-in skins, with 1× and 2× player sizes. These are static a
 
 ## Download and install
 
-[**Download Avni 0.1.0 for Apple Silicon (.dmg)**](https://github.com/ramazanayyildiz/avni/releases/download/v0.1.0/Avni_0.1.0_aarch64.dmg) · [Release notes and checksums](https://github.com/ramazanayyildiz/avni/releases/tag/v0.1.0)
+[**Download Avni 0.1.2 for Apple Silicon (.dmg)**](https://github.com/ramazanayyildiz/avni/releases/download/v0.1.2/Avni_0.1.2_aarch64.dmg) · [Release notes and checksums](https://github.com/ramazanayyildiz/avni/releases/tag/v0.1.2)
 
 1. Download `Avni_<version>_aarch64.dmg` from the release's **Assets** section.
 2. Open it and drag **Avni.app** into **Applications**.
